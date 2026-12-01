@@ -9214,5 +9214,29 @@
   "lat": 38.118916,
   "lon": 140.630142,
   "candidate_count": 1
+ },
+ "東京都上野原町棡原": {
+  "matched_title": "東京都",
+  "lat": 35.689503,
+  "lon": 139.691727,
+  "candidate_count": 1
+ },
+ "東京都上野原町島田地区 駒門": {
+  "matched_title": "東京都",
+  "lat": 35.689503,
+  "lon": 139.691727,
+  "candidate_count": 1
+ },
+ "宮城県仙台市青葉区上愛子字十三枚田": {
+  "matched_title": "宮城県仙台市青葉区上愛子",
+  "lat": 38.265358,
+  "lon": 140.722534,
+  "candidate_count": 1
+ },
+ "宮城県仙台市泉区実沢字新松山": {
+  "matched_title": "宮城県仙台市泉区実沢新松山",
+  "lat": 38.316715,
+  "lon": 140.804184,
+  "candidate_count": 1
  }
 }
