@@ -9286,5 +9286,53 @@
   "lat": 38.262302,
   "lon": 140.760117,
   "candidate_count": 1
+ },
+ "山梨県上野原市島田地区 鶴島": {
+  "matched_title": "山梨県上野原市",
+  "lat": 35.63028,
+  "lon": 139.108612,
+  "candidate_count": 1
+ },
+ "山梨県上野原市巌地区 川合": {
+  "matched_title": "山梨県上野原市",
+  "lat": 35.63028,
+  "lon": 139.108612,
+  "candidate_count": 1
+ },
+ "山梨県上野原市島田": {
+  "matched_title": "山梨県上野原市",
+  "lat": 35.63028,
+  "lon": 139.108612,
+  "candidate_count": 1
+ },
+ "山梨県上野原市島田地区 駒門": {
+  "matched_title": "山梨県上野原市",
+  "lat": 35.63028,
+  "lon": 139.108612,
+  "candidate_count": 1
+ },
+ "山梨県上野原市大鶴地区 大倉": {
+  "matched_title": "山梨県上野原市大曽根",
+  "lat": 35.645527,
+  "lon": 139.094971,
+  "candidate_count": 4
+ },
+ "山梨県上野原市上野原地区 八米": {
+  "matched_title": "山梨県上野原市上野原",
+  "lat": 35.63784,
+  "lon": 139.109634,
+  "candidate_count": 1
+ },
+ "宮城県大和町学苑": {
+  "matched_title": "宮城県大和町学苑",
+  "lat": 38.352749,
+  "lon": 140.837555,
+  "candidate_count": 1
+ },
+ "宮城県仙台市太白区山田自由が丘": {
+  "matched_title": "宮城県仙台市太白区山田自由ケ丘",
+  "lat": 38.228687,
+  "lon": 140.81395,
+  "candidate_count": 1
  }
 }
