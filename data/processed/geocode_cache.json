@@ -9424,5 +9424,17 @@
   "lat": 38.502415,
   "lon": 141.29921,
   "candidate_count": 1
+ },
+ "東京都八王子市西寺方町": {
+  "matched_title": "東京都八王子市西寺方町",
+  "lat": 35.680161,
+  "lon": 139.272888,
+  "candidate_count": 1
+ },
+ "東京都青梅市富岡": {
+  "matched_title": "東京都青梅市富岡",
+  "lat": 35.829243,
+  "lon": 139.29776,
+  "candidate_count": 1
  }
 }
