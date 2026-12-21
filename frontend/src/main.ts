@@ -480,6 +480,22 @@ map.on("load", async () => {
     });
   }
 
+  // A plain outbound link to Google Maps, for route guidance and Street View.
+  // This is an ordinary <a href>, not the Maps JavaScript API: it needs no API
+  // key, costs nothing per view, and keeps this map on 地理院タイル, so none of
+  // the Maps Platform billing or terms apply. rel="noopener" stops the opened
+  // tab from reaching back into this one through window.opener.
+  const googleMapsLink = (lat: number, lng: number) => {
+    const q = `${lat.toFixed(6)},${lng.toFixed(6)}`;
+    return (
+      `<a href="https://www.google.com/maps/search/?api=1&amp;query=${q}"` +
+      ` target="_blank" rel="noopener noreferrer"` +
+      ` style="display:inline-block;margin-top:8px;padding:4px 10px;border-radius:6px;` +
+      `background:#1a73e8;color:#fff;font-size:12px;text-decoration:none">` +
+      `Google Mapsで開く ↗</a>`
+    );
+  };
+
   // single click: bear point details only
   map.on("click", (e) => {
     const hits = map.queryRenderedFeatures(e.point, {
@@ -508,7 +524,10 @@ map.on("load", async () => {
           (dates.length > 12 ? ` ほか${dates.length - 12}件` : "") +
           "</small>"
         : `<b>出没日</b>: ${props.date}`;
-    const html = `${header}<hr style="margin:6px 0;border:none;border-top:1px solid #d8dee4"/>${details}`;
+    const [lng, lat] = (f.geometry as any).coordinates as [number, number];
+    const html =
+      `${header}<hr style="margin:6px 0;border:none;border-top:1px solid #d8dee4"/>${details}` +
+      `<br/>${googleMapsLink(lat, lng)}`;
     new maplibregl.Popup()
       .setLngLat((f.geometry as any).coordinates)
       .setHTML(html)
@@ -528,7 +547,10 @@ map.on("load", async () => {
             : '<span style="color:#cf222e">暗空条件 (SQM≥20) を満たさない</span>');
     new maplibregl.Popup()
       .setLngLat(lngLat)
-      .setHTML(`${body}<br/><small>${lat.toFixed(4)}, ${lng.toFixed(4)} / Atlas ${LP_YEAR}</small>`)
+      .setHTML(
+        `${body}<br/><small>${lat.toFixed(4)}, ${lng.toFixed(4)} / Atlas ${LP_YEAR}</small>` +
+          `<br/>${googleMapsLink(lat, lng)}`,
+      )
       .addTo(map);
   };
 
